@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Natural Tones Brand Colors */
+  --color-natural-sage: #5A5A40;
+  --color-natural-sage-dark: #484833;
+  --color-natural-khaki: #8C8A76;
+  --color-natural-clay: #A3A18F;
+  --color-natural-parchment: #F9F8F3;
+  --color-natural-cream: #FAF9F5;
+  --color-natural-border: #E2E0D4;
+  --color-natural-subborder: #D4D1C1;
+  --color-natural-inner: #F0EFE6;
+  --color-natural-charcoal: #2C2C2C;
+  --color-natural-light: #FBFBFA;
+
+  /* High Contrast Highlights for collation */
+  --color-col-del-bg: #FFEAEA;
+  --color-col-del-border: #FFC1C1;
+  --color-col-del-text: #C48484;
+  
+  --color-col-ins-bg: #E8F0E8;
+  --color-col-ins-border: #B5D1B5;
+  --color-col-ins-text: #4A634A;
+
+  --color-col-sub-bg: #F5EFEB;
+  --color-col-sub-border: #D8CFC4;
+  --color-col-sub-text: #8C7055;
+}
+
+/* Custom continuous line underlines for collation */
+.witness-omission-highlight {
+  background-color: var(--color-col-del-bg);
+  border-bottom: 2px solid var(--color-col-del-border);
+}
+
+.witness-addition-highlight {
+  background-color: var(--color-col-ins-bg);
+  border-bottom: 2px solid var(--color-col-ins-border);
+}

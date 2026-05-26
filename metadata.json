@@ -1,0 +1,6 @@
+{
+  "name": "Litera-Diff",
+  "description": "Outil d'analyse philologique moderne. Compare des textes sources et analyse les divergences lexicographiques (OCR, modernisation, silence éditorial ou variantes) grâce à un moteur heuristique assisté par l'IA Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
